@@ -1,6 +1,6 @@
 # Software funnel — rozhodnutia na implementáciu
 
-Toto je zadanie pre ďalšieho agenta. Marketingový záznam a anglický text stránok sú v `docs/software-funnel-brainstorm.md`. Tu sa už nerozhoduje stratégia. Uloženie formulára je v repozitári. Ďalšie zadanie je sekcia Meranie.
+Toto je zadanie pre ďalšieho agenta. Marketingový záznam a anglický text stránok sú v `docs/software-funnel-brainstorm.md`. Plán pripojenia Meta je v `docs/meta-pripojenie.md`. Tu sa už nerozhoduje stratégia. Uloženie formulára je v repozitári. Ďalšie zadanie je sekcia Meranie.
 
 Customer-facing text je anglický. Cieľové publikum je USA. Slovenskú verziu webu nerobíme.
 
