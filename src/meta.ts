@@ -179,5 +179,22 @@ export async function sendLeadEvent(config: CapiConfig, input: CapiLead): Promis
   } catch {
     throw new Error("CAPI request failed");
   }
+
+  const raw = await response.text().catch(() => "");
+  const safe = raw.split(config.metaCapiAccessToken).join("[token]");
+  let eventsReceived: number | undefined;
+  let detail: unknown = safe.slice(0, 300);
+  try {
+    const json = JSON.parse(raw) as {
+      events_received?: number;
+      messages?: unknown;
+      error?: { message?: string };
+    };
+    eventsReceived = json.events_received;
+    detail = json.messages ?? json.error?.message ?? null;
+  } catch {
+    // The body was not JSON. The sliced text is enough.
+  }
+  console.log(`CAPI ${response.status} events_received=${eventsReceived ?? "?"} detail=${JSON.stringify(detail)}`);
   if (!response.ok) throw new Error(`CAPI responded ${response.status}`);
 }
