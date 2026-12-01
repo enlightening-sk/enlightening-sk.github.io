@@ -14,13 +14,22 @@ Homepage `enlightening.sk` zostáva firemná stránka. Funnel je samostatná vet
 - Reklama je úzka (jeden problém). Landing a identita sú široké (viem riešiť viac druhov softvérových problémov).
 - Cena sa v reklame nezobrazuje. Na landingu áno, ešte pred formulárom, ako filter.
 - Sadzba na prvý test: **from $95/hour**. Hodinová sadzba, nie fixed price. Pred štartom: priority, orientačný odhad hodín a weekly hour limit.
-- Prvý experiment má tri uhly. Úspech sa meria cost per qualified lead, nie CTR a nie počtom všetkých formulárov.
+- Tri reklamné uhly ostávajú zásobou ďalších kreatív. Prvý platený test ich nespúšťa naraz. Od 1. 12. 2026 ide jedna kampaň, jedna sada a existujúce všeobecné video. Podrobnosti sú v sekcii Rozhodnutie 1. decembra 2026 a v `docs/meta-pripojenie.md`.
   - Existing software / performance / legacy: „Something in our existing software is becoming a problem.“
   - AI / LLM integration: „We want AI to do something useful and reliable in our actual product/business.“
   - Backend / integrations: „We need an experienced engineer to build/connect the part behind our product.“
+- Úspech prvého testu je jeden uzavretý klient. Pod ním sú kvalifikované príležitosti, discovery cally a odoslané ponuky. Cost per qualified lead, CTR a počet všetkých formulárov sú diagnostika.
 - MVP development je na landingu len sekundárna capability. Do prvých reklám nejde.
 - Message-matched landingy (`/software/backend`, `/software/ai`, …) až podľa dát. Vo V1 všetky reklamy vedú na jeden landing.
 - Meranie sa stavia ešte pred prvou platenou kampaňou. Model eventov z 10. októbra je v sekcii Meranie. Názvy z 9. októbra (LandingView, ContactView, FormSubmit) sa nepoužijú.
+
+## Rozhodnutie 1. decembra 2026 — prvý platený test
+
+Zdroj je rozhovor z tohto dňa a kontrola účtu. Prevádzkový zápis, text reklamy, rozpočet a pravidlá vyhodnotenia sú v `docs/meta-pripojenie.md`, sekcia Prvá kampaň.
+
+Prvé spustenie je jedna pozastavená kampaň, jedna sada a jedna reklama s existujúcim videom. Lifetime rozpočet je $210 na 14 dní, priemer $15 na deň. Aktivácia čaká na vetu aktivuj so stropom $210. Ďalšie uhly prídu až po prvých briefoch.
+
+Video `ad.mp4` leží mimo gitu. Je to Variant 1. Široký hook a stopáž nad 30–45 sekúnd sú známe obmedzenie tohto benchmarku. Pred štartom sa video neprestrieľa.
 
 ## Tri vrstvy
 
@@ -190,7 +199,7 @@ V1 nemá: Calendly, admin UI, `/software/ai`, attribution dashboard ani ďalšie
 
 Landing, formulár a thank-you page sú v `software/`. Case studies sú na landingu ako návrh a dajú sa upraviť bez čakania na backend. Fotka v About zatiaľ nie je.
 
-Uloženie formulára, Turnstile, Resend, MariaDB, privacy stránka a presun z GitHub Pages na alwaysdata sú v `docs/software-funnel-implementation.md`. Backend je Node.js a TypeScript, nie PHP. Pixel, CAPI, súhlas a atribúcia z 10. októbra sú v tom istom zadaní, v sekcii Meranie, a v kóde zatiaľ nie sú.
+Uloženie formulára, Turnstile, Resend, MariaDB, privacy stránka a presun z GitHub Pages na alwaysdata sú v `docs/software-funnel-implementation.md`. Backend je Node.js a TypeScript, nie PHP. Pixel, CAPI, súhlas a atribúcia z 10. októbra sú v tom istom zadaní, v sekcii Meranie, a v kóde v `src/meta.ts` a `src/lead.ts`.
 
 ## V1 copy
 

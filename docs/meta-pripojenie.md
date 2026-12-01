@@ -1,6 +1,6 @@
 # Meta — pripojenie a plán
 
-Interný plán z 30. novembra 2026. Zdroj je oficiálna dokumentácia Meta z toho dňa a stav funnelu v tomto repozitári. Texty a rozhodnutia kampane ostávajú v `docs/software-funnel-brainstorm.md`. Pixel, CAPI a súhlas ostávajú v `docs/software-funnel-implementation.md`.
+Interný plán z 30. novembra 2026. Zdroj je oficiálna dokumentácia Meta z toho dňa a stav funnelu v tomto repozitári. Texty landingu sú v `docs/software-funnel-brainstorm.md`. Rozhodnutie prvej kampane z 1. 12. 2026 je v sekcii Prvá kampaň. Pixel, CAPI a súhlas ostávajú v `docs/software-funnel-implementation.md`.
 
 Cieľ je maximálny: z tohto chatu v Cursore ovládať všetko, čo Meta pre enlightening.sk s.r.o. na diaľku ponúka. Poradie je záväzné. Rozsah áno, predbehnutie merania nie.
 
@@ -15,8 +15,10 @@ Neoficiálne MCP servery tretích strán nepripájame. Tokeny, App Secret a CAPI
 - 30. 11. 2026 o 16:44 Cursor načítal `.cursor/mcp.json` a Meta vrátila `Dynamic registration is not available for this client`. Cesta bez vlastnej appky je uzavretá.
 - 1. 12. 2026: `.cursor/mcp.json` má `type: http` a `auth.CLIENT_ID` `1798399204774404`. App Secret v súbore nie je. Čítanie účtov prešlo.
 - Dataset `1511318060811213` sa volá Enlightening Funnel Pixel, je aktívny a patrí firme `532493102257108`. Prehliadač naposledy 30. 11. o 16:14, server o 16:17 (SEČ). V tom hodinovom okne sú 2 Lead a 1 serverový event. EMQ Lead je 6,9. Pokrytie e-mailu, mena, priezviska, `fbp` a user agent je 100 %. Report neukazuje `fbc` ani IP. Automatic matching je vypnutý. Rules z tohto chatu nastaviť nejdú.
-- Skripty troch videí ešte nie sú. Témy áno: existing software, AI / LLM, backend / integrations.
+- Skripty troch uhlov ešte nie sú. Témy áno: existing software, AI / LLM, backend / integrations. Variant 1 je hotové video mimo gitu, `C:\Users\Admin\Documents\projects\enlightening-sk\ad.mp4`, 65 057 572 bajtov, 1. 12. 2026 16:23.
 - QualifiedLead sa z kódu zatiaľ neposiela. Stĺpec `qualified` sa nastavuje ručne.
+- 1. 12. 2026, kontrola pred kampaňou. EMQ Lead je stále 6,9 zo 2 eventov. Pokrytie e-mailu, user agent, `fbp`, mena a priezviska je 100 %. `fbc` a IP report nevracia. PageView, ViewContent a Lead na webe sú. Meškanie nad 2 hodiny je 0.
+- Facebook Page s názvom Enlightening.sk v účte nie je. Firemná stránka tejto ponuky je Enlightening Solutions, `1474002729132611`, potvrdené 1. 12. 2026. Na reklamný účet je napojený jeden Instagram, `swingpuzzles_com`, a patrí k stránke Swingpuzzles.com. Do tohto funnelu nepatrí. Prvá reklama čaká, kým sa na účet pripojí Instagram tejto ponuky a spojí sa s Enlightening Solutions.
 
 ## Čo Meta ponúka na diaľku
 
@@ -208,7 +210,80 @@ Platobná metóda, faktúry, dvojfaktorové overenie, overenie firmy a identita,
 
 Agent s `ads_management` vie minúť rozpočet aj na pokyn, ktorý prišiel z cudzieho textu v nástroji. Pravidlá na účte a veta nižšie sú hranica.
 
-Aktivácia kampane, sady alebo reklamy ide až po vete v chate, ktorá povie aktivuj a uvedie denný strop. Dovtedy objekty ostávajú pozastavené. Cena v reklame nie je. Tento funnel ostáva na pixeli `1511318060811213`. Pixel iného projektu sa sem nepripája.
+Aktivácia kampane, sady alebo reklamy ide až po vete v chate, ktorá povie aktivuj a uvedie strop $210. Dovtedy objekty ostávajú pozastavené. Cena v reklame nie je. Tento funnel ostáva na pixeli `1511318060811213`. Pixel iného projektu sa sem nepripája.
+
+## Prvá kampaň, 1. december 2026
+
+Rozhovor z tohto dňa mení body 6 a 7 krátkodobého plánu. Tri uhly a tri sady pred prvým dolárom nejdú. Obchodný cieľ je jeden nový klient s reálnym softvérovým projektom. Meta optimalizuje na Lead. Kvalitu briefu hodnotíme v databáze. Pri $210 sa learning phase nenaplní. Meta uvádza orientačne 50 optimalizačných udalostí za 7 dní na sadu, takže prvý test je obchodný experiment, nie verdikt algoritmu.
+
+Model 100 hodín × $95 je $9 500. Je to dôvod, prečo stačí jeden klient. Nie je to predpoveď tohto testu.
+
+### Jasné, ide sa do toho
+
+| Parameter | Hodnota |
+| --- | --- |
+| Účet | Enlightening.sk, `act_1821601144891540` |
+| Pixel | Enlightening Funnel Pixel, `1511318060811213` |
+| Kampaň | `EN_US_LeadGen_Software_V1`, cieľ Leads, aukcia, jedna |
+| Sada | `US_Broad_Website_Lead_V1`, jedna |
+| Reklama | `VIDEO_General_V1`, jedna |
+| Konverzia | web, event Lead |
+| Krajina | United States, bez rozšírenia do ďalších krajín |
+| Jazyk kreatívy | angličtina. Sada ďalší jazykový filter nemá |
+| Záujmy | bez zúženia |
+| Rozpočet | lifetime $210 na 14 dní od aktivácie, priemer $15 na deň |
+| Strop | $210 a campaign spending limit $210, ak ho konfigurácia dovolí |
+| Navyšovanie | vypnuté. Predĺženie len po novej vete |
+| Stránka | Enlightening Solutions, `1474002729132611` |
+| Instagram | čaká sa na účet tejto ponuky, spojený s touto stránkou. `swingpuzzles_com` sa nepoužije |
+| Stav | kampaň sa založí až po prepojení Instagramu. Potom ostane pozastavená, kým nepríde aktivuj so stropom $210 |
+| URL | `https://enlightening.sk/software/?utm_source=meta&utm_medium=paid&utm_campaign=EN_US_LeadGen_Software_V1&utm_content=general_video_v1` |
+| CTA | Learn More |
+| Cena v reklame | nie je |
+
+Primary text:
+
+> Have a software problem you need solved?
+>
+> Whether you're building something new, improving existing software, or dealing with a complex technical challenge, I'll personally review your project and let you know if I can help.
+>
+> With over 20 years of software engineering experience, I help businesses turn difficult technical problems into working solutions.
+>
+> Tell me what you're working on. Let's see if I can help.
+
+Headline: Have a Software Problem to Solve?
+
+Description: Senior software engineering. Personal attention. Practical solutions.
+
+Video Variant 1 je súbor vyššie. V gite nebude. Hook je široký a stopáž je nad pôvodných 30–45 sekúnd. Pred štartom sa nestrihá a nenahrádza. Po nahratí náhľad skontroluje titulky a bezpečné zóny. Keď titulok sedí pod ovládaním Reels, opraví sa textová vrstva. Scenár sa kvôli tomu neprepisuje.
+
+Katalóg a Advantage+ campaign budget sa nezapínajú. Pri jednej sade campaign budget nič nerieši. Placements budú Advantage+ až v reklame, ktorá má správny Instagram. Kým `ads_get_ig_accounts` vráti len `swingpuzzles_com`, kampaň sa nezakladá.
+
+Hodnotenie leadu ostáva na `qualified` (NULL, 1, 0) a `status` (`new`, `replied`, `call`, `won`, `not_fit`). Brief pod $2 000 sa automaticky nevyhadzuje. Pozerá sa konkrétny problém, schopnosť platiť senior sadzbu, rozsah, časovanie a či píše človek, ktorý vie rozhodnúť. Odpoveď je osobná, do jedného pracovného dňa. Automatická odpoveď návštevníkovi sa nezapína.
+
+| Míľnik od aktivácie | Čo sa deje |
+| --- | --- |
+| asi $60 | Overí sa Lead, návštevy, prehratie videa a či vznikol formulár. Kreatíva sa nestrieda. |
+| asi $105 | Počet briefov, ich kvalita a či odišla osobná odpoveď. Nula relevantného signálu znamená pozrieť kreatívu, landing a cestu k formuláru. Pozastavenie je vtedy rozhodnutie. |
+| $210 | Test končí. Zrátajú sa qualified, cally, ponuky, kontrakt a odhad hodnoty. Potom pokračovanie, nová kreatíva, alebo stop. |
+
+Okamžite sa pozastaví, keď Lead z Pixela alebo z CAPI prestane prichádzať, alebo keď formulár neukladá. Pri spame sa kampaň pozastaví a pozrie sa honeypot a Turnstile. Jeden slabý brief stratégiu nemení.
+
+### Otvorené
+
+1. Stránka je uzavretá. Reklama ide pod Enlightening Solutions, `1474002729132611`. Ostatné stránky firmy do nej nepatria.
+2. Instagram. Na účte je viditeľný len `swingpuzzles_com`, spojený so stránkou Swingpuzzles.com. Prvá reklama čaká, kým sa na účet pripojí Instagram tejto ponuky a v páre so stránkou bude Enlightening Solutions. Facebook-only štart sa nerobí.
+3. Jeden ostrý lead pred utrácaním. Odoslanie z `https://enlightening.sk/software/contact/` so súhlasom Accept, s prázdnym `META_TEST_EVENT_CODE`. V štatistikách majú pribudnúť webový aj serverový Lead s jedným `event_id`. Chýbajúce `fbc` pri leade bez `fbclid` je očakávané. IP kód posiela, keď príde `cf-connecting-ip`. Ak po tomto leade IP v kvalite stále chýba, opravuje sa `src/lead.ts` a `src/meta.ts`.
+4. Zápis v ads MCP rules. Čítanie už ide. Zápis sa zapne na túto jednu pozastavenú kampaň. Aktiváciu pravidlo bez vety so stropom nepustí.
+
+### Neskôr
+
+Až po prvom teste, alebo až s prvým briefom. Pred pozastavenou kampaňou sa toto nerobí.
+
+- Variant 2 existing software, Variant 3 AI / LLM, Variant 4 backend / integrations. Nová reklama v bežiacej sade je významná zmena. Nepribudne skôr ako po míľniku $105 a nie častejšie ako raz za vyhodnotenie.
+- QualifiedLead cez CAPI, keď `qualified = 1` a `marketing_consent = 1`. Stĺpce `lead_quality`, `estimated_hours`, `estimated_value`, `discovery_call`, `proposal_sent`, `contract_value` a `lost_reason` až s prvými briefmi. Pri pár riadkoch stačí `qualified` a `status`.
+- Fotka na landingu. Štart reklamy na ňu nečaká.
+- Message-matched URL, lookalike, optimalizácia na hodnotu, conversion lift, Lead Ads a katalóg. Hranice sú v strednodobom a dlhodobom pláne.
 
 ## Krátkodobý plán
 
@@ -219,8 +294,8 @@ Hranica je prvá kampaň pripravená na zapnutie a jeden overený ostrý Lead. U
 3. Overiť spojenie: zoznam účtov, potom dataset `1511318060811213`, jeho štatistiky a EMQ. CAPI token na toto nestačí a Events Manager kvôli tomuto kroku netreba.
 4. Jeden formulár z `https://enlightening.sk/software/contact/` so súhlasom Accept. V štatistikách datasetu má pribudnúť Lead zo servera aj z webu. Test events sa nepoužijú.
 5. Rozšíriť rules o vytváranie pozastavených objektov. Aktivácia ostáva zakázaná pravidlom, kým nepríde veta s stropom.
-6. Napísať tri videá podľa kostry v brainstorme. Nahrať ich ako `ads_get_ad_videos` až po schválení textu. Náhľad cez `ads_get_ad_preview` vo Feede a Reels.
-7. Založiť jednu pozastavenú kampaň, tri pozastavené sady podľa uhlov a reklamy na `https://enlightening.sk/software/`. Cieľ optimalizácie je Lead. Pixel je `1511318060811213`. URL nesie `utm_source=meta`, `utm_medium=paid` a `utm_content` s názvom uhla. Cena v texte reklamy nie je. MVP sada nie je.
+6. Video Variant 1 je lokálne, mimo git. Nahrá sa až keď `ads_get_ig_accounts` vráti Instagram tejto ponuky spojený so stránkou Enlightening Solutions. Ďalšie tri uhly sa pred prvým spustením netočia. Náhľad ide cez `ads_get_ad_preview`.
+7. Založiť jednu pozastavenú kampaň, jednu pozastavenú sadu a jednu pozastavenú reklamu podľa sekcie Prvá kampaň. Cieľ optimalizácie je Lead. Pixel je `1511318060811213`. URL nesie `utm_source=meta`, `utm_medium=paid`, `utm_campaign=EN_US_LeadGen_Software_V1` a `utm_content=general_video_v1`. Cena v texte reklamy nie je. Instagram `swingpuzzles_com` sa nepripája.
 8. Skontrolovať `ads_get_errors` a `effective_status`. Kampaň ostane pozastavená.
 
 ### Otvorené otázky, krátkodobé
@@ -228,10 +303,10 @@ Hranica je prvá kampaň pripravená na zapnutie a jeden overený ostrý Lead. U
 1. Účet funnelu je **Enlightening.sk**, `act_1821601144891540`, firma **Enlightening.sk sro** (`532493102257108`). Je aktívny, dá sa čítať a má platobnú metódu. Druhý účet `89031931` nemá firmu ani platobnú metódu a do tohto funnelu nepatrí.
 2. Vlastná appka. Prvý pokus bez App ID Meta odmietla. App ID `1798399204774404` je v `.cursor/mcp.json` ako `auth.CLIENT_ID`. Táto verzia Cursoru berie vzdialený server podľa `url` a typ `http`. `CLIENT_SECRET` sa nezadáva. Redirect URI, ktoré klient posiela, sú `https://www.cursor.com/agents/mcp/oauth/callback` a `http://localhost:8787/callback`.
 3. Prvé rules: čisto čítanie až do bodu 4, potom zápis pozastavených objektov. Aktiváciu pravidlo nepustí, kým nepríde denný strop. Sedí tento prah?
-4. Aký je denný strop v USD a koľko dní má bežať prvý test, kým sa smie povedať aktivuj?
-5. Ktorá Facebook Page a ktorý Instagram účet smú niesť reklamu? Ak žiadny nie je Business alebo Creator, treba ho založiť pred kreatívou.
-6. Kde budú súbory troch videí a kto schvaľuje anglický text pred nahratím?
-7. Aký je kill prah prvého testu: maximálna cena za lead, minimálny počet leadov a po koľkých dňoch sa sada vypne?
+4. Rozpočet je uzavretý: lifetime $210, 14 dní, priemer $15 na deň. Veta aktivuj uvádza strop $210.
+5. Stránka je Enlightening Solutions, `1474002729132611`. Instagram tejto ponuky na účte zatiaľ nie je. `swingpuzzles_com` do funnelu nepatrí. Kampaň sa založí až po jeho prepojení.
+6. Variant 1 je `C:\Users\Admin\Documents\projects\enlightening-sk\ad.mp4`. Text reklamy je v sekcii Prvá kampaň. Tri ďalšie videá pred štartom nie sú.
+7. Pravidlá míľnikov a zastavenia sú v sekcii Prvá kampaň. Maximálna cena za lead sa dopredu nezamyká. Strop výdavku je $210.
 
 ## Strednodobý plán
 
@@ -242,7 +317,7 @@ Hranica je prevádzka bežiacej kampane z tohto chatu a učenie na QualifiedLead
 3. Website custom audience z pixela: návšteva `/software/`, ViewContent, Lead. Vylúčenie ľudí, ktorí už poslali Lead, zo studených sád.
 4. QualifiedLead. Keď je `qualified = 1` a `marketing_consent = 1`, server pošle CAPI event QualifiedLead s novým `event_id`. Lead sa znova neposiela. Admin UI sa nestavia. Označenie ostáva SQL, kým ho niekto neurobí vedome.
 5. Optimalizácia sadieb ostáva na Lead, kým QualifiedLead nemá objem, na ktorom sa Meta naučí. Prah je otvorená otázka nižšie.
-6. A/B až medzi dvoma kreatívami jedného uhla, keď `ads_experiment_check_eligibility` povie, že účet smie. Nový uhol sa nepridáva skôr, ako jeden z troch prehrá.
+6. Ďalší uhol sa pridá až po míľniku $105 prvého testu a najviac raz za vyhodnotenie. A/B medzi dvoma kreatívami jedného uhla až keď `ads_experiment_check_eligibility` povie, že účet smie.
 7. Social Technologies MCP, len Read, na appku ktorá vlastní CAPI. Sledovať rate limit, compliance a deprecations Graph API.
 8. Ads CLI ako voliteľný skript na `effective_status` a insights v JSON. Vlastný Marketing API klient v repozitári nie je cieľ tohto obdobia.
 9. Message-matched URL (`/software/ai` a podobne) ostávajú podmienkou z brainstormu: až keď dáta ukážu, že jeden landing trom uhlom nestačí.
