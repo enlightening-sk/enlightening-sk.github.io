@@ -13,7 +13,8 @@ Neoficiálne MCP servery tretích strán nepripájame. Tokeny, App Secret a CAPI
 - Conversions API token v `.env` eventy posiela. Čítanie datasetu aj štatistík ním končí na `Missing Permission`. Jeden konkrétny Lead, `event_id` a deduplikácia sa ním pozrieť nedajú.
 - `META_TEST_EVENT_CODE` na produkcii ostáva prázdny. Inak ostrý lead neučí reklamu.
 - 30. 11. 2026 o 16:44 Cursor načítal `.cursor/mcp.json` a Meta vrátila `Dynamic registration is not available for this client`. Cesta bez vlastnej appky je uzavretá.
-- 1. 12. 2026: `.cursor/mcp.json` má `type: http` a `auth.CLIENT_ID` `1798399204774404`. App Secret v súbore nie je.
+- 1. 12. 2026: `.cursor/mcp.json` má `type: http` a `auth.CLIENT_ID` `1798399204774404`. App Secret v súbore nie je. Čítanie účtov prešlo.
+- Dataset `1511318060811213` sa volá Enlightening Funnel Pixel, je aktívny a patrí firme `532493102257108`. Prehliadač naposledy 30. 11. o 16:14, server o 16:17 (SEČ). V tom hodinovom okne sú 2 Lead a 1 serverový event. EMQ Lead je 6,9. Pokrytie e-mailu, mena, priezviska, `fbp` a user agent je 100 %. Report neukazuje `fbc` ani IP. Automatic matching je vypnutý. Rules z tohto chatu nastaviť nejdú.
 - Skripty troch videí ešte nie sú. Témy áno: existing software, AI / LLM, backend / integrations.
 - QualifiedLead sa z kódu zatiaľ neposiela. Stĺpec `qualified` sa nastavuje ručne.
 
