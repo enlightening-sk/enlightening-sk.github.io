@@ -236,7 +236,7 @@ Model 100 hodín × $95 je $9 500. Je to dôvod, prečo stačí jeden klient. Ni
 | Navyšovanie | vypnuté. Predĺženie len po novej vete |
 | Stránka | Enlightening Solutions, `1474002729132611` |
 | Instagram | `enlightening_solutions`, `17841459104024256`, `page_id` `1474002729132611`. `swingpuzzles_com` sa nepoužije |
-| Stav | platný koncept `EN_US_LeadGen_Software_V1`, `120249866296760727`, je v drafte so lifetime 180 € a bez chyby. Nie je zverejnený. Starší koncept `120249866279260727` má zbytočný spend cap a čaká na zmazanie. Sada ešte nie je: Ads MCP rules blokujú úpravu zacielenia. 14-dňové okno sa nastaví až pri aktivuj |
+| Stav | koncept je kompletný a nezverejnený. Kampaň `120249866296760727`, sada `120249866429220727`, reklama `VIDEO_General_V1` `120249866432300727`. Predbežný koniec sady je 15. 12. 2026 23:00 SEČ a pri aktivuj sa posunie na 14 dní od zapnutia. Starší koncept `120249866279260727` je zmazaný. Video nie je generatívna AI. Označenie sa nezapísalo: appka `1798399204774404` je vo vývojárskom režime, Meta vrátila `1885183` |
 | URL | `https://enlightening.sk/software/?utm_source=meta&utm_medium=paid&utm_campaign=EN_US_LeadGen_Software_V1&utm_content=general_video_v1` |
 | CTA | Learn More |
 | Cena v reklame | nie je |
@@ -275,7 +275,7 @@ Okamžite sa pozastaví, keď Lead z Pixela alebo z CAPI prestane prichádzať, 
 2. Instagram je uzavretý. `enlightening_solutions`, `17841459104024256`, má `page_id` `1474002729132611`. `swingpuzzles_com` sa nepoužije.
 3. Mena účtu je EUR, `currency_offset` 100. Strop je 180 €, zadaný 1. 12. 2026. Druhý účet `89031931` je tiež v EUR, nemá platobnú metódu a do funnelu nepatrí.
 4. Jeden ostrý lead pred utrácaním. Odoslanie z `https://enlightening.sk/software/contact/` so súhlasom Accept, s prázdnym `META_TEST_EVENT_CODE`. V štatistikách majú pribudnúť webový aj serverový Lead s jedným `event_id`. Chýbajúce `fbc` pri leade bez `fbclid` je očakávané. IP kód posiela, keď príde `cf-connecting-ip`. Ak po tomto leade IP v kvalite stále chýba, opravuje sa `src/lead.ts` a `src/meta.ts`.
-5. Zápis v ads MCP rules. Rozpočet už ide. Úprava zacielenia je stále blokovaná, takže sada sa nezaloží, kým sa v Business Suite, Nastavenia, Integrácie, Ads MCP server, na účte Enlightening.sk nepovolí úprava zacielenia. Aktivácia ostáva zakázaná, kým nepríde aktivuj.
+5. Zápis v ads MCP rules. Rozpočet, zacielenie aj úprava kreatívy sú povolené. Samostatná kreatíva s označením, že video nie je AI, neprešla: appka `1798399204774404` je vo vývojárskom režime. Aktivácia ostáva zakázaná, kým nepríde aktivuj.
 
 ### Neskôr
 
