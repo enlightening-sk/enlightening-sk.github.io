@@ -18,7 +18,7 @@ Neoficiálne MCP servery tretích strán nepripájame. Tokeny, App Secret a CAPI
 - Skripty troch uhlov ešte nie sú. Témy áno: existing software, AI / LLM, backend / integrations. Variant 1 je hotové video mimo gitu, `C:\Users\Admin\Documents\projects\enlightening-sk\ad.mp4`, 65 057 572 bajtov, 1. 12. 2026 16:23.
 - QualifiedLead sa z kódu zatiaľ neposiela. Stĺpec `qualified` sa nastavuje ručne.
 - 1. 12. 2026, kontrola pred kampaňou. EMQ Lead je stále 6,9 zo 2 eventov. Pokrytie e-mailu, user agent, `fbp`, mena a priezviska je 100 %. `fbc` a IP report nevracia. PageView, ViewContent a Lead na webe sú. Meškanie nad 2 hodiny je 0.
-- Facebook Page s názvom Enlightening.sk v účte nie je. Firemná stránka tejto ponuky je Enlightening Solutions, `1474002729132611`, potvrdené 1. 12. 2026. Instagram tejto ponuky je `enlightening_solutions`, `17841459104024256`, viditeľný na reklamnom účte od 1. 12. 2026. V odpovedi nemá `page_id`, takže so stránkou Enlightening Solutions ešte spojený nie je. `swingpuzzles_com` (`17841477963333711`) ostáva na stránke Swingpuzzles.com a do tohto funnelu nepatrí.
+- Facebook Page s názvom Enlightening.sk v účte nie je. Firemná stránka tejto ponuky je Enlightening Solutions, `1474002729132611`, potvrdené 1. 12. 2026. Instagram tejto ponuky je `enlightening_solutions`, `17841459104024256`, a od 1. 12. 2026 17:41 má `page_id` `1474002729132611`. `swingpuzzles_com` (`17841477963333711`) ostáva na stránke Swingpuzzles.com a do tohto funnelu nepatrí.
 
 ## Čo Meta ponúka na diaľku
 
@@ -231,12 +231,12 @@ Model 100 hodín × $95 je $9 500. Je to dôvod, prečo stačí jeden klient. Ni
 | Krajina | United States, bez rozšírenia do ďalších krajín |
 | Jazyk kreatívy | angličtina. Sada ďalší jazykový filter nemá |
 | Záujmy | bez zúženia |
-| Rozpočet | lifetime $210 na 14 dní od aktivácie, priemer $15 na deň |
-| Strop | $210 a campaign spending limit $210, ak ho konfigurácia dovolí |
+| Rozpočet | lifetime strop z $210 na 14 dní od aktivácie, priemer $15 na deň. Účet je v EUR, čiastka v eurách ešte nie je zadaná |
+| Strop | ten istý lifetime limit aj ako spending limit, v centoch EUR |
 | Navyšovanie | vypnuté. Predĺženie len po novej vete |
 | Stránka | Enlightening Solutions, `1474002729132611` |
-| Instagram | `enlightening_solutions`, `17841459104024256`. Kampaň čaká na `page_id` `1474002729132611`. `swingpuzzles_com` sa nepoužije |
-| Stav | kampaň sa založí až po prepojení Instagramu. Potom ostane pozastavená, kým nepríde aktivuj so stropom $210 |
+| Instagram | `enlightening_solutions`, `17841459104024256`, `page_id` `1474002729132611`. `swingpuzzles_com` sa nepoužije |
+| Stav | prepojenie stránky a Instagramu je hotové. Koncept kampane čaká na strop v EUR, lebo účet Enlightening.sk je v eurách. Potom ostane nezapnutý, kým nepríde aktivuj |
 | URL | `https://enlightening.sk/software/?utm_source=meta&utm_medium=paid&utm_campaign=EN_US_LeadGen_Software_V1&utm_content=general_video_v1` |
 | CTA | Learn More |
 | Cena v reklame | nie je |
@@ -257,7 +257,7 @@ Description: Senior software engineering. Personal attention. Practical solution
 
 Video Variant 1 je súbor vyššie. V gite nebude. Hook je široký a stopáž je nad pôvodných 30–45 sekúnd. Pred štartom sa nestrihá a nenahrádza. Po nahratí náhľad skontroluje titulky a bezpečné zóny. Keď titulok sedí pod ovládaním Reels, opraví sa textová vrstva. Scenár sa kvôli tomu neprepisuje.
 
-Katalóg a Advantage+ campaign budget sa nezapínajú. Pri jednej sade campaign budget nič nerieši. Placements budú Advantage+ až v reklame s `enlightening_solutions` a `page_id` `1474002729132611`. Kým to párovanie v `ads_get_ig_accounts` chýba, kampaň sa nezakladá.
+Katalóg sa nezapína. Rozpočet je na kampani, lifetime $210. Pri jednej sade sa budget na sadu nedáva. Placements sú Advantage+ s `enlightening_solutions` a stránkou Enlightening Solutions.
 
 Hodnotenie leadu ostáva na `qualified` (NULL, 1, 0) a `status` (`new`, `replied`, `call`, `won`, `not_fit`). Brief pod $2 000 sa automaticky nevyhadzuje. Pozerá sa konkrétny problém, schopnosť platiť senior sadzbu, rozsah, časovanie a či píše človek, ktorý vie rozhodnúť. Odpoveď je osobná, do jedného pracovného dňa. Automatická odpoveď návštevníkovi sa nezapína.
 
@@ -272,9 +272,10 @@ Okamžite sa pozastaví, keď Lead z Pixela alebo z CAPI prestane prichádzať, 
 ### Otvorené
 
 1. Stránka je uzavretá. Reklama ide pod Enlightening Solutions, `1474002729132611`. Ostatné stránky firmy do nej nepatria.
-2. Instagram `enlightening_solutions` na účte je. Chýba spojenie so stránkou Enlightening Solutions: v `ads_get_ig_accounts` nemá `page_id`. Po prepojení v nastavení stránky má párovanie ukázať `1474002729132611`. Facebook-only štart sa nerobí. `swingpuzzles_com` sa nepoužije.
-3. Jeden ostrý lead pred utrácaním. Odoslanie z `https://enlightening.sk/software/contact/` so súhlasom Accept, s prázdnym `META_TEST_EVENT_CODE`. V štatistikách majú pribudnúť webový aj serverový Lead s jedným `event_id`. Chýbajúce `fbc` pri leade bez `fbclid` je očakávané. IP kód posiela, keď príde `cf-connecting-ip`. Ak po tomto leade IP v kvalite stále chýba, opravuje sa `src/lead.ts` a `src/meta.ts`.
-4. Zápis v ads MCP rules. Čítanie už ide. Zápis sa zapne na túto jednu pozastavenú kampaň. Aktiváciu pravidlo bez vety so stropom nepustí.
+2. Instagram je uzavretý. `enlightening_solutions`, `17841459104024256`, má `page_id` `1474002729132611`. `swingpuzzles_com` sa nepoužije.
+3. Mena účtu je EUR, `currency_offset` 100. Schválených $210 sa do kampane nezadá, kým nie je povedaná čiastka v eurách. Druhý účet `89031931` je tiež v EUR, nemá platobnú metódu a do funnelu nepatrí.
+4. Jeden ostrý lead pred utrácaním. Odoslanie z `https://enlightening.sk/software/contact/` so súhlasom Accept, s prázdnym `META_TEST_EVENT_CODE`. V štatistikách majú pribudnúť webový aj serverový Lead s jedným `event_id`. Chýbajúce `fbc` pri leade bez `fbclid` je očakávané. IP kód posiela, keď príde `cf-connecting-ip`. Ak po tomto leade IP v kvalite stále chýba, opravuje sa `src/lead.ts` a `src/meta.ts`.
+5. Zápis v ads MCP rules. Čítanie už ide. Zápis sa zapne na túto jednu pozastavenú kampaň. Aktiváciu pravidlo bez vety so stropom nepustí.
 
 ### Neskôr
 
@@ -294,7 +295,7 @@ Hranica je prvá kampaň pripravená na zapnutie a jeden overený ostrý Lead. U
 3. Overiť spojenie: zoznam účtov, potom dataset `1511318060811213`, jeho štatistiky a EMQ. CAPI token na toto nestačí a Events Manager kvôli tomuto kroku netreba.
 4. Jeden formulár z `https://enlightening.sk/software/contact/` so súhlasom Accept. V štatistikách datasetu má pribudnúť Lead zo servera aj z webu. Test events sa nepoužijú.
 5. Rozšíriť rules o vytváranie pozastavených objektov. Aktivácia ostáva zakázaná pravidlom, kým nepríde veta s stropom.
-6. Video Variant 1 je lokálne, mimo git. Nahrá sa až keď `enlightening_solutions` (`17841459104024256`) má v `ads_get_ig_accounts` `page_id` `1474002729132611`. Ďalšie tri uhly sa pred prvým spustením netočia. Náhľad ide cez `ads_get_ad_preview`.
+6. Video Variant 1 je lokálne, mimo git. Nahrá sa na účet ako podklad reklamy `VIDEO_General_V1`. Ďalšie tri uhly sa pred prvým spustením netočia. Náhľad ide cez `ads_get_ad_preview`.
 7. Založiť jednu pozastavenú kampaň, jednu pozastavenú sadu a jednu pozastavenú reklamu podľa sekcie Prvá kampaň. Cieľ optimalizácie je Lead. Pixel je `1511318060811213`. URL nesie `utm_source=meta`, `utm_medium=paid`, `utm_campaign=EN_US_LeadGen_Software_V1` a `utm_content=general_video_v1`. Cena v texte reklamy nie je. Instagram `swingpuzzles_com` sa nepripája.
 8. Skontrolovať `ads_get_errors` a `effective_status`. Kampaň ostane pozastavená.
 
@@ -304,7 +305,7 @@ Hranica je prvá kampaň pripravená na zapnutie a jeden overený ostrý Lead. U
 2. Vlastná appka. Prvý pokus bez App ID Meta odmietla. App ID `1798399204774404` je v `.cursor/mcp.json` ako `auth.CLIENT_ID`. Táto verzia Cursoru berie vzdialený server podľa `url` a typ `http`. `CLIENT_SECRET` sa nezadáva. Redirect URI, ktoré klient posiela, sú `https://www.cursor.com/agents/mcp/oauth/callback` a `http://localhost:8787/callback`.
 3. Prvé rules: čisto čítanie až do bodu 4, potom zápis pozastavených objektov. Aktiváciu pravidlo nepustí, kým nepríde denný strop. Sedí tento prah?
 4. Rozpočet je uzavretý: lifetime $210, 14 dní, priemer $15 na deň. Veta aktivuj uvádza strop $210.
-5. Stránka je Enlightening Solutions, `1474002729132611`. Instagram je `enlightening_solutions`, `17841459104024256`. Kampaň sa založí až keď toto párovanie vráti `page_id` stránky. `swingpuzzles_com` do funnelu nepatrí.
+5. Stránka je Enlightening Solutions, `1474002729132611`. Instagram je `enlightening_solutions`, `17841459104024256`, s týmto `page_id`. `swingpuzzles_com` do funnelu nepatrí.
 6. Variant 1 je `C:\Users\Admin\Documents\projects\enlightening-sk\ad.mp4`. Text reklamy je v sekcii Prvá kampaň. Tri ďalšie videá pred štartom nie sú.
 7. Pravidlá míľnikov a zastavenia sú v sekcii Prvá kampaň. Maximálna cena za lead sa dopredu nezamyká. Strop výdavku je $210.
 
