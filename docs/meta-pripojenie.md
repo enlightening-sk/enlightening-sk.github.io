@@ -12,6 +12,8 @@ Neoficiálne MCP servery tretích strán nepripájame. Tokeny, App Secret a CAPI
 - Na `/software/contact/` je Pixel `1511318060811213`, Turnstile a odoslanie na `/api/lead`.
 - Conversions API token v `.env` eventy posiela. Čítanie datasetu aj štatistík ním končí na `Missing Permission`. Jeden konkrétny Lead, `event_id` a deduplikácia sa ním pozrieť nedajú.
 - `META_TEST_EVENT_CODE` na produkcii ostáva prázdny. Inak ostrý lead neučí reklamu.
+- 30. 11. 2026 o 16:44 Cursor načítal `.cursor/mcp.json` a Meta vrátila `Dynamic registration is not available for this client`. Cesta bez vlastnej appky je uzavretá.
+- 1. 12. 2026: `.cursor/mcp.json` má `type: http` a `auth.CLIENT_ID` `1798399204774404`. App Secret v súbore nie je.
 - Skripty troch videí ešte nie sú. Témy áno: existing software, AI / LLM, backend / integrations.
 - QualifiedLead sa z kódu zatiaľ neposiela. Stĺpec `qualified` sa nastavuje ručne.
 
@@ -223,7 +225,7 @@ Hranica je prvá kampaň pripravená na zapnutie a jeden overený ostrý Lead. U
 ### Otvorené otázky, krátkodobé
 
 1. Ktorý Business Manager a aké `act_` ID je účet pre tento funnel? Pixel iného projektu ostáva bokom. Treba názov účtu, nie len „ten istý Business Manager“.
-2. Ideme cestou bez vlastnej appky, alebo vlastnou appkou v `mcp.json`? Rozhodne prvý pokus o pripojenie. App ID a redirect URI sa doplnia sem, keď budú.
+2. Vlastná appka. Prvý pokus bez App ID Meta odmietla. App ID `1798399204774404` je v `.cursor/mcp.json` ako `auth.CLIENT_ID`. Táto verzia Cursoru berie vzdialený server podľa `url` a typ `http`. `CLIENT_SECRET` sa nezadáva. Redirect URI, ktoré klient posiela, sú `https://www.cursor.com/agents/mcp/oauth/callback` a `http://localhost:8787/callback`.
 3. Prvé rules: čisto čítanie až do bodu 4, potom zápis pozastavených objektov. Aktiváciu pravidlo nepustí, kým nepríde denný strop. Sedí tento prah?
 4. Aký je denný strop v USD a koľko dní má bežať prvý test, kým sa smie povedať aktivuj?
 5. Ktorá Facebook Page a ktorý Instagram účet smú niesť reklamu? Ak žiadny nie je Business alebo Creator, treba ho založiť pred kreatívou.
