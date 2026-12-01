@@ -27,7 +27,7 @@ Homepage `enlightening.sk` zostáva firemná stránka. Funnel je samostatná vet
 
 Zdroj je rozhovor z tohto dňa a kontrola účtu. Prevádzkový zápis, text reklamy, rozpočet a pravidlá vyhodnotenia sú v `docs/meta-pripojenie.md`, sekcia Prvá kampaň.
 
-Prvé spustenie je jedna pozastavená kampaň, jedna sada a jedna reklama s existujúcim videom. Lifetime rozpočet je $210 na 14 dní, priemer $15 na deň. Aktivácia čaká na vetu aktivuj so stropom $210. Ďalšie uhly prídu až po prvých briefoch.
+Prvé spustenie je jedna nezapnutá kampaň, jedna sada a jedna reklama s existujúcim videom. Lifetime rozpočet je 180 € na 14 dní od aktivácie, priemer asi 13 € na deň. Aktivácia čaká na vetu aktivuj. Ďalšie uhly prídu až po prvých briefoch.
 
 Video `ad.mp4` leží mimo gitu. Je to Variant 1. Široký hook a stopáž nad 30–45 sekúnd sú známe obmedzenie tohto benchmarku. Pred štartom sa video neprestrieľa.
 
