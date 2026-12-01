@@ -224,7 +224,7 @@ Hranica je prvá kampaň pripravená na zapnutie a jeden overený ostrý Lead. U
 
 ### Otvorené otázky, krátkodobé
 
-1. Ktorý Business Manager a aké `act_` ID je účet pre tento funnel? Pixel iného projektu ostáva bokom. Treba názov účtu, nie len „ten istý Business Manager“.
+1. Účet funnelu je **Enlightening.sk**, `act_1821601144891540`, firma **Enlightening.sk sro** (`532493102257108`). Je aktívny, dá sa čítať a má platobnú metódu. Druhý účet `89031931` nemá firmu ani platobnú metódu a do tohto funnelu nepatrí.
 2. Vlastná appka. Prvý pokus bez App ID Meta odmietla. App ID `1798399204774404` je v `.cursor/mcp.json` ako `auth.CLIENT_ID`. Táto verzia Cursoru berie vzdialený server podľa `url` a typ `http`. `CLIENT_SECRET` sa nezadáva. Redirect URI, ktoré klient posiela, sú `https://www.cursor.com/agents/mcp/oauth/callback` a `http://localhost:8787/callback`.
 3. Prvé rules: čisto čítanie až do bodu 4, potom zápis pozastavených objektov. Aktiváciu pravidlo nepustí, kým nepríde denný strop. Sedí tento prah?
 4. Aký je denný strop v USD a koľko dní má bežať prvý test, kým sa smie povedať aktivuj?
